@@ -1,17 +1,29 @@
-1. ESP-IDF v5.0.7
-Install ESP-IDF v5.0.7:
+# Installation & Setup
 
-https://dl.espressif.com/dl/esp-idf/
+Follow the steps below to install the required tools and upload the firmware to the ESP32-based flight controller.
 
-2. Betaflight Configurator v10.10.0
-Download Betaflight Configurator 10.10.0:
+## 1. ESP-IDF v5.0.7
 
-https://github.com/betaflight/betaflight-configurator/releases/tag/10.10.0
+Install **ESP-IDF version 5.0.7**, the official development framework used to build and flash firmware for ESP32 devices.
 
-Betaflight Configurator is used to configure and monitor the ESP32-based flight controller.
+**Download:** [ESP-IDF v5.0.7](https://dl.espressif.com/dl/esp-idf/)
 
-3. Firmware Upload
-For uploading the firmware to the ESP32, use Espressif's browser-based esptool-js:
+## 2. Betaflight Configurator v10.10.0
 
-https://espressif.github.io/esptool-js/
+Download and install **Betaflight Configurator version 10.10.0**.
 
+Betaflight Configurator is used to configure, manage, and monitor the ESP32-based flight controller.
+
+**Download:** [Betaflight Configurator v10.10.0](https://github.com/betaflight/betaflight-configurator/releases/tag/10.10.0)
+
+## 3. Firmware Upload
+
+Use **Espressif's Web-based ESPTool (esptool-js)** to flash the firmware onto the ESP32 directly through a web browser.
+
+**Open:** [ESPTool Web Flasher](https://espressif.github.io/esptool-js/)
+
+Connect the ESP32 to your computer via USB, open the ESPTool website, and follow the instructions to upload the firmware.
+
+---
+
+**Note:** Make sure all required tools are installed and the ESP32 is properly connected before proceeding with the firmware flashing process.
